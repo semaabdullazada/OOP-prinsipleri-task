@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\bin\Debug\net10.0\EncapsulationTask.exe
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\bin\Debug\net10.0\EncapsulationTask.deps.json
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\bin\Debug\net10.0\EncapsulationTask.runtimeconfig.json
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\bin\Debug\net10.0\EncapsulationTask.runtimeconfig.dev.json
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\bin\Debug\net10.0\EncapsulationTask.dll
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\bin\Debug\net10.0\EncapsulationTask.pdb
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.AssemblyInfo.cs
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.dll
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\refint\EncapsulationTask.dll
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.pdb
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\EncapsulationTask.genruntimeconfig.cache
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\ref\EncapsulationTask.dll
+C:\Users\HP\Desktop\Encapsulatn\EncapsulationTask\EncapsulationTask\obj\Debug\net10.0\Encapsul.57DEFAED.Up2Date
